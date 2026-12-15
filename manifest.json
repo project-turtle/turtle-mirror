@@ -1,0 +1,16 @@
+{
+  "id": "org.turtleos.mirror",
+  "name": "Mirror",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "description": "Check how you look before a call: click it to see your camera in a small mirror.",
+  "author": "Turtle Shell",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/project-turtle/turtle-mirror",
+  "repository": "project-turtle/turtle-mirror",
+  "entry": "extension.js",
+  "icon": "icons/camera-web-symbolic.svg",
+  "categories": [
+    "utilities"
+  ]
+}
