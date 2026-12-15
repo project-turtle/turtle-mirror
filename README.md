@@ -29,10 +29,3 @@ and each time the preview opens.
 
 `gjs`, GStreamer 1.22 or newer with its base plugins, and for PipeWire cameras
 `pipewire-gstreamer`. Fedora Workstation has all of them.
-
-## Release
-
-Change `"version"` in `manifest.json`, commit, and push a matching tag like
-`v1.0.1`. The workflow builds the `.turtle-ext` and publishes the release.
-
-Mirror is licensed under GPL-2.0-or-later. See `LICENSE`.
