@@ -6,8 +6,8 @@
   "description": "Check how you look before a call: click it to see your camera in a small mirror.",
   "author": "Turtle Shell",
   "license": "GPL-2.0-or-later",
-  "homepage": "https://github.com/project-turtle/turtle-mirror",
-  "repository": "project-turtle/turtle-mirror",
+  "homepage": "https://github.com/project-turtle/ext-mirror",
+  "repository": "project-turtle/ext-mirror",
   "entry": "extension.js",
   "icon": "icons/camera-web-symbolic.svg",
   "categories": [

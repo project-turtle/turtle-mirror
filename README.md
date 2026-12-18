@@ -10,8 +10,8 @@ If you have more than one camera, right-click the button and pick one under
 it's using.
 
 To install it, open Settings → Extensions, click **+**, choose **GitHub Repository…**
-and enter `project-turtle/turtle-mirror`. You can also run
-`turtle-ext install github:project-turtle/turtle-mirror`.
+and enter `project-turtle/ext-mirror`. You can also run
+`turtle-ext install github:project-turtle/ext-mirror`.
 
 ## How it works
 
